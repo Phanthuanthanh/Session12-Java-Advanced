@@ -15,8 +15,6 @@ import DBContext.connectionMySql;
  */
 
 public class DoctorLoginModule {
-
-    // PHẦN 2 - THỰC THI: Viết lại đoạn code đăng nhập an toàn
     public void login(String doctorCode, String password) {
         Connection conn = connectionMySql.connectionMySql();
 
